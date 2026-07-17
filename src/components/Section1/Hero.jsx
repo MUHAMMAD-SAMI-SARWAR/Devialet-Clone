@@ -31,7 +31,7 @@ const Hero = () => {
     <div className='relative'>
         <h1 className='md:text-[100px] lg:text-[115px] xl:text-[145px] text-[50px] font-serif text-center md:tracking-[20px] md:-translate-y-2.5'>DEVIALET</h1>
         
-        <div className='absolute md:top-[320px] md:left-8 lg:left-10 lg:top-[400px] lg:text-xl xl:left-10 xl:top-[550px] left-4 top-[70px]'>
+        <div className='absolute md:top-[320px] md:left-8 lg:left-10 lg:top-[400px] lg:text-xl xl:left-10 xl:top-[500px] left-4 top-[70px]'>
           <p className='md:font-semibold md:text-[13px] text-sm font-medium lg:text-lg xl:text-lg pl-3 mt-1.5 md:mt-0'>Get Your Sonic Fix:Where Luxury Meets</p>
           <p className='md:font-semibold md:text-[13px] text-sm font-medium lg:text-lg xl:text-lg pl-3'>Acoustical Euphoria with Devialet</p>
           
