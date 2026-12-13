@@ -1,16 +1,39 @@
-# React + Vite
+# Devialet Homepage Clone (UI Practice)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React and Tailwind CSS recreation of the Devialet homepage hero section, built to practise modern UI development, layout and styling.
 
-Currently, two official plugins are available:
+> Educational project only. This is a front-end practice clone and is not affiliated with or endorsed by Devialet.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Hero section recreated with React components
+- Styled with Tailwind CSS utility classes
+- Built with Vite for fast development
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- Vite
+- Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Run Locally
+
+```bash
+git clone https://github.com/MUHAMMAD-SAMI-SARWAR/Devialet-Clone.git
+cd Devialet-Clone
+npm install
+npm run dev
+```
+
+## What I Learned
+
+- Breaking a real website design into React components
+- Matching spacing, typography and layout with Tailwind CSS
+- Structuring a Vite + React project
+
+## Author
+
+**Muhammad Sami Sarwar** — Frontend Developer (React, JavaScript, Tailwind CSS)
+
+- GitHub: https://github.com/MUHAMMAD-SAMI-SARWAR
+- LinkedIn: https://www.linkedin.com/in/sami-sarwar-185792336
